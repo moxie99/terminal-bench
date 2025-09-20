@@ -1,0 +1,18 @@
+﻿# Broken requirements.txt with version conflicts
+# This file contains incompatible package versions that need to be fixed
+
+numpy==1.19.5
+pandas==1.3.0
+matplotlib==3.4.2
+requests==2.25.1
+flask==2.0.1
+scikit-learn==0.24.2
+jupyter==1.0.0
+seaborn==0.11.1
+plotly==5.0.0
+
+# These versions have known conflicts:
+# - numpy 1.19.5 is incompatible with newer pandas versions
+# - matplotlib 3.4.2 has issues with newer numpy versions
+# - scikit-learn 0.24.2 requires older numpy versions
+# - seaborn 0.11.1 is incompatible with newer matplotlib versions
